@@ -1,0 +1,23 @@
+[
+  {
+    "state": "payment_change",
+    "action": "run_payment_tests",
+    "reward": 1.0,
+    "next_state": "catalog_change",
+    "done": false
+  },
+  {
+    "state": "payment_change",
+    "action": "skip_payment_tests",
+    "reward": -0.5,
+    "next_state": "catalog_change",
+    "done": false
+  },
+  {
+    "state": "catalog_change",
+    "action": "run_catalog_tests",
+    "reward": 0.7,
+    "next_state": null,
+    "done": true
+  }
+]
